@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "job_id": "20261204-162-tjii-40000-waveform-access-audit",
+  "enabled": true,
+  "kind": "bounded_institutional_tjii_access_audit",
+  "runner": "tools/tct_mechanism_explorer/run_tjii_40000_waveform_access_audit_162.sh",
+  "timeout_seconds": 120,
+  "result_paths": [
+    "validation_runs/tjii_40000_waveform_access_audit_162"
+  ],
+  "summary_path": "validation_runs/tjii_40000_waveform_access_audit_162/summary.json",
+  "fuel_track": "fuel_agnostic_control",
+  "machine": "TJ-II",
+  "shot_ids": [
+    40000
+  ],
+  "source": "https://info.fusion.ciemat.es/InternalReport/IR1532.pdf",
+  "purpose": "Read-only HTTP+JSON bounded inventory and LOP01 access probe for discharge 40000; verify accessibility only, no waveform ingestion or scientific validation.",
+  "interpretation_contract": {
+    "observation_only": true,
+    "scientific_gates_unchanged": true,
+    "tct_causal_claims_prohibited": true,
+    "pb11_fidelity_unvalidated": true,
+    "no_automatic_successor": true
+  }
+}
