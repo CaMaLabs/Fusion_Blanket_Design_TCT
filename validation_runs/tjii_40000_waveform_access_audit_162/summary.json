@@ -1,0 +1,48 @@
+{
+  "bounded_signal_json_accessible": false,
+  "claim_boundary": "Only HTTP/JSON access diagnostic. No waveform ingested or calibrated; no causal TCT experiment or p-B11 fidelity claim. Endpoint failures are infrastructure/access uncertainty, not negative physics.",
+  "classification": "TJII_40000_REMOTE_ACCESS_UNVERIFIED",
+  "clock_reference_verified": false,
+  "fuel_track": "fuel_agnostic_control",
+  "job_id": "20261204-162-tjii-40000-waveform-access-audit",
+  "license_verified": false,
+  "machine": "TJ-II",
+  "native_solver_ready": false,
+  "next_gate": "Verify complete shot/channel metadata, units, timebase, provenance and access/license before separate waveform ingest; no science successor automatically authorized.",
+  "probes": [
+    {
+      "content_type": null,
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>",
+      "http_status": null,
+      "json_complete": false,
+      "name": "signal_inventory",
+      "response_bytes": 0,
+      "response_truncated": false,
+      "top_level_keys": [],
+      "url": "https://info.fusion.ciemat.es/cgi-bin/TJII_getlist.cgi?shot=40000"
+    },
+    {
+      "content_type": null,
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>",
+      "http_status": null,
+      "json_complete": false,
+      "name": "LOP01_1200_1210ms",
+      "response_bytes": 0,
+      "response_truncated": false,
+      "top_level_keys": [],
+      "url": "https://info.fusion.ciemat.es/cgi-bin/TJII_getdata.cgi?shot=40000&signal=LOP01&tstart=1200&tstop=1210"
+    }
+  ],
+  "sample_spacing_verified": false,
+  "schema_version": 1,
+  "scientific_validation": false,
+  "shot_ids": [
+    40000
+  ],
+  "signal_inventory_json_accessible": false,
+  "signal_units_verified": false,
+  "source": "https://info.fusion.ciemat.es/InternalReport/IR1532.pdf",
+  "source_type": "institutional_API_documentation",
+  "timestamp_utc": "2026-12-05T01:50:52.914224+00:00",
+  "waveform_ingested": false
+}

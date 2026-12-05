@@ -1,0 +1,86 @@
+{
+  "branch": "agent/tct-pulse-train-audit",
+  "elapsed_seconds": 1.666792869567871,
+  "error": null,
+  "finished_utc": "2026-12-05T01:50:52.960261Z",
+  "git_artifact_policy": {
+    "local_only_omitted_count": 0,
+    "local_only_omitted_files": [],
+    "max_file_bytes": 99614720,
+    "max_total_bytes": 268435456,
+    "selected_result_bytes": 2119,
+    "selected_result_files": [
+      "validation_runs/tjii_40000_waveform_access_audit_162/summary.json"
+    ]
+  },
+  "head_before": "fb45b947d226577fe90d26d012b59154d8100b8d",
+  "host": "ubuntu",
+  "job_file": "agent_pipeline/jobs/20261204-162-tjii-40000-waveform-access-audit.json",
+  "job_id": "20261204-162-tjii-40000-waveform-access-audit",
+  "log_path": "agent_pipeline/logs/20261204-162-tjii-40000-waveform-access-audit.log",
+  "log_sha256": "13cfa8a16368d98b2b5005035282e470595b51e921fbf47c9de4f95da9ca3bc2",
+  "platform": "Linux-7.0.0-14-generic-x86_64-with-glibc2.43",
+  "python": "3.14.4",
+  "result_paths": [
+    "validation_runs/tjii_40000_waveform_access_audit_162"
+  ],
+  "return_code": 0,
+  "runner": "tools/tct_mechanism_explorer/run_tjii_40000_waveform_access_audit_162.sh",
+  "runner_sha256": "3fcbc568d1e6ab3a4015fd991240047d9378adf690d0fcccf687fb1656501b68",
+  "runtime_wrapper": "tools/agent_pipeline/run_tct_job.sh",
+  "runtime_wrapper_sha256": "494e9bf2fe9d3c693545d715f909a662a0c7718735aee544bed3f45bf5c336d8",
+  "schema_version": 1,
+  "started_utc": "2026-12-05T01:50:51.292586Z",
+  "success": true,
+  "summary": {
+    "bounded_signal_json_accessible": false,
+    "claim_boundary": "Only HTTP/JSON access diagnostic. No waveform ingested or calibrated; no causal TCT experiment or p-B11 fidelity claim. Endpoint failures are infrastructure/access uncertainty, not negative physics.",
+    "classification": "TJII_40000_REMOTE_ACCESS_UNVERIFIED",
+    "clock_reference_verified": false,
+    "fuel_track": "fuel_agnostic_control",
+    "job_id": "20261204-162-tjii-40000-waveform-access-audit",
+    "license_verified": false,
+    "machine": "TJ-II",
+    "native_solver_ready": false,
+    "next_gate": "Verify complete shot/channel metadata, units, timebase, provenance and access/license before separate waveform ingest; no science successor automatically authorized.",
+    "probes": [
+      {
+        "content_type": null,
+        "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>",
+        "http_status": null,
+        "json_complete": false,
+        "name": "signal_inventory",
+        "response_bytes": 0,
+        "response_truncated": false,
+        "top_level_keys": [],
+        "url": "https://info.fusion.ciemat.es/cgi-bin/TJII_getlist.cgi?shot=40000"
+      },
+      {
+        "content_type": null,
+        "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>",
+        "http_status": null,
+        "json_complete": false,
+        "name": "LOP01_1200_1210ms",
+        "response_bytes": 0,
+        "response_truncated": false,
+        "top_level_keys": [],
+        "url": "https://info.fusion.ciemat.es/cgi-bin/TJII_getdata.cgi?shot=40000&signal=LOP01&tstart=1200&tstop=1210"
+      }
+    ],
+    "sample_spacing_verified": false,
+    "schema_version": 1,
+    "scientific_validation": false,
+    "shot_ids": [
+      40000
+    ],
+    "signal_inventory_json_accessible": false,
+    "signal_units_verified": false,
+    "source": "https://info.fusion.ciemat.es/InternalReport/IR1532.pdf",
+    "source_type": "institutional_API_documentation",
+    "timestamp_utc": "2026-12-05T01:50:52.914224+00:00",
+    "waveform_ingested": false
+  },
+  "summary_path": "validation_runs/tjii_40000_waveform_access_audit_162/summary.json",
+  "summary_sha256": "235c5330c55aeb95a2b2d798afe64b8f71080b38fd048eadb2dfe7144dd2b0b4",
+  "timed_out": false
+}
