@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "job_id": "20261204-162-tjii-40000-waveform-access-audit",
+  "processed_result_job_id": "20261204-162-tjii-40000-waveform-access-audit",
+  "classification": "TJII_40000_REMOTE_ACCESS_UNVERIFIED",
+  "job_class": "bounded_institutional_tjii_access_audit",
+  "fuel_track": "fuel_agnostic_control",
+  "machine": "TJ-II",
+  "shot_ids": [
+    40000
+  ],
+  "source": "https://info.fusion.ciemat.es/InternalReport/IR1532.pdf",
+  "source_type": "institutional_API_documentation",
+  "machine_receipt_blob_sha": "3bb83b9646db7f5704f922988fcf000471786407",
+  "summary_sha256": "235c5330c55aeb95a2b2d798afe64b8f71080b38fd048eadb2dfe7144dd2b0b4",
+  "return_code": 0,
+  "elapsed_seconds": 1.666792869567871,
+  "probes_attempted": 2,
+  "probes_accessible": 0,
+  "response_bytes": 0,
+  "diagnostic_channel": "LOP01",
+  "requested_window_ms": [
+    1200,
+    1210
+  ],
+  "failure": "SSL: CERTIFICATE_VERIFY_FAILED: unable to get local issuer certificate",
+  "state": "source-blocked",
+  "scientific_assessment": "neutral",
+  "waveform_ingested": false,
+  "signal_units_verified": false,
+  "clock_reference_verified": false,
+  "sample_spacing_verified": false,
+  "license_verified": false,
+  "native_solver_ready": false,
+  "pb11_fidelity_validated": false,
+  "scientific_interpretation": "Worker completed access diagnostic; both HTTPS probes failed certificate verification before HTTP response. No observational waveform, prospective or causal analog, or controller-in-loop evidence. No M3D-C1 gates applied or changed.",
+  "claim_boundary": "Access diagnostic only; no TCT or p-B11 physics, ignition or net power inference.",
+  "new_job_id": null,
+  "successor_status": "No automatic successor per manifest. Source intake owns verified TLS/access prerequisite; establish trusted certificate chain without disabling verification, then verify metadata, license and timebase before ingestion.",
+  "processed_utc": "2026-12-05T03:08:06Z"
+}
