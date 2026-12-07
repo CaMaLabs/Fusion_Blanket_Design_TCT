@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "job_id": "20261207-163-native-coil-wall-replay",
+  "processed_result_job_id": "20261207-163-native-coil-wall-replay",
+  "classification": "M3DC1_NATIVE_INDUCTION_ANALOG_COMPLETE",
+  "fuel_track": "fuel_agnostic_control",
+  "machine": "normalized-native-M3D-C1",
+  "shot_ids": [],
+  "machine_receipt_blob_sha": "153128b27eac2ad52c05b8c7dc29e93f4bf446ad",
+  "summary_blob_sha": "ab6cc1a6433a373147bc477921e10af1dcf7c9fe",
+  "machine_log_sha256": "1a89f08f6b817cbe7dc9e3f65881fcdafa37e08c78bdddbb74860dc6667d54",
+  "return_code": 0,
+  "elapsed_seconds": 137.02257466316223,
+  "zero_equivalence": {
+    "pass": true,
+    "max_abs_error": 0
+  },
+  "frozen_width_gain_min_pct_exclusive": 0.02,
+  "frozen_jpk_increase_max_pct_inclusive": 0.1,
+  "qualifying_comparisons": 1,
+  "total_comparisons": 12,
+  "active_qualifying": 0,
+  "active_comparisons": 6,
+  "qualifying_time": 0.07,
+  "width_gain_pct": 4.037506779374622,
+  "jpk_change_pct": -0.42574126075132224,
+  "scientific_interpretation": "Five native cases completed; exact zero equivalence. Weakens active-pulse widening mechanism at tested settings; isolated delayed response supports further testing but not temporal robustness. No solver failure.",
+  "claim_boundary": "Normalized GEM localized flux-equation source, irmp=0; no coil boundary drive, calibrated physical current, target heat or energy, closed-loop authority, p-B11 fidelity, ignition or net power established.",
+  "new_job_id": null,
+  "successor_status": "No successor in current manifest inventory. Prioritize 161 extraction versus integration isolation before further physical interpretation.",
+  "processed_utc": "2026-12-07T08:28:10Z"
+}
