@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "job_id": "20261207-163-native-coil-wall-replay",
+  "enabled": true,
+  "kind": "bounded_native_induction_and_wall_preflight",
+  "runner": "tools/tct_mechanism_explorer/run_native_coil_wall_preflight_163.sh",
+  "timeout_seconds": 1800,
+  "result_paths": ["validation_runs/m3dc1_tct_native_coil_wall_163"],
+  "summary_path": "validation_runs/m3dc1_tct_native_coil_wall_163/summary.json",
+  "fuel_track": "fuel_agnostic_control",
+  "purpose": "Audit the installed M3D-C1 coil and wall inputs and run a paired, normalized GEM induction-source replay using existing inputs. Preserve coil-driven replay and calibrated target heat-load metrics as explicit open gates."
+}
