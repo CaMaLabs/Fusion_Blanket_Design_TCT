@@ -356,3 +356,36 @@ python3 plasma/island_target.py --cache /tmp/tct-target-release --levels 1 --out
 ```
 
 [Coarse coupled runs](runs/island_target_screen.json) · [Refined coupled runs](runs/island_target_refined.json)
+
+## Weaker momentum coupling and earlier field forcing
+
+The first screen holds the pressure model, target cuts and five transport times fixed. Two cases use the same 46 mm moving mask as before with its momentum penalty set to 5% or 20% of the original. The mask fractions are coupling strengths in the slab solver. The cases do not prescribe a different probe mass or diameter.
+
+The field cases retain the same localized source profile. The nominal pass and a pass at four times its field amplitude center the source at the initial island axis at 3.67 ms. Earlier field-only passes compress the active window from 7.34 ms to 4.08 ms, centering the source at 2.04 ms. Those passes use four or eight times the nominal amplitude in either polarity. Earlier timing and the faster passage of the field pattern are both part of this comparison.
+
+The initial condition and 14.68 ms release window match the preceding pressure and target transport runs. A candidate passes the screen only if its worst-case peak target power and eventual target energy each fall at least 1% below the matched no-probe control across both target cuts and all five transport times. Eventual energy uses the treated upper bound and control lower bound when a trace remains unresolved. The 1% threshold is a screening choice. We also record smaller changes for each case.
+
+The force law represents the momentum effect of a prescribed crossing. Its prescribed magnetic component remains a localized field. The two ideal absorbing plates measure aggregated power and energy in normalized units. Verification of wall heating per unit area or experimental energy per ELM requires different diagnostics.
+
+The topology follow-up examines the two strongest early field passes and the unforced control at 2.04, 4.49 and 8.56 ms. The first sample is at center crossing with the field on. The last two samples follow shutoff. The diagnostic searches for elliptic axes on the one-turn magnetic field-line map and uses the projected in-plane critical points as additional seeds. Where the axial field changes sign the one-turn map is undefined in its axial-coordinate parameterization. In that case the planar critical points are still reported.
+
+| Refined case | Eventual target energy change | Peak target power change across the ten transport settings |
+| --- | ---: | ---: |
+| 5% momentum coupling | +3.88% | +0.81% to +7.65% |
+| 20% momentum coupling | +23.49% | +12.85% to +37.13% |
+| Nominal time, 4× field | +0.0099% | −0.38% to +0.13% |
+| Early, 8× field | +0.0096% | −0.58% to +0.28% |
+| Early, reversed 8× field | +0.0140% | −0.51% to +0.30% |
+
+No tested case passed the screen. Both momentum cases increased peak power in all settings on both meshes. On the coarse grid every field-only case changed eventual energy by less than 0.023%. The 8× positive field retained one elliptic axis at each sample. With reversed polarity the projected slice showed two centers during the pass, while the guide field reversed and prevented classification with the one-turn map. Both meshes recovered one elliptic axis after shutoff at both sampled times. This result leaves persistent island breakup unverified.
+
+Run from the parent of this directory.
+
+```sh
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+python3 plasma/island_actuation_screen.py --cache /tmp/tct-actuation --level 0 --output plasma/runs/island_actuation_screen.json
+python3 plasma/island_actuation_screen.py --cache /tmp/tct-actuation --level 1 --cases momentum_05 momentum_20 field_4x early_field_8x early_field_reversed_8x --output plasma/runs/island_actuation_refined.json
+python3 plasma/island_actuation_topology.py --cache /tmp/tct-actuation --output plasma/runs/island_actuation_topology.json
+```
+
+[Coarse actuation sweep](runs/island_actuation_screen.json) · [Refined actuation sweep](runs/island_actuation_refined.json) · [Magnetic-axis checks](runs/island_actuation_topology.json)

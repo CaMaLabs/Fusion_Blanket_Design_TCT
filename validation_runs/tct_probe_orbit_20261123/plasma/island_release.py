@@ -91,7 +91,8 @@ def equations(grid, model, solid, field, drive, *, exhaust_center=EXHAUST_CENTER
     return evaluate
 
 
-def simulate(name, level, drive=CURVATURE, *, exhaust_center=EXHAUST_CENTER, observer=None):
+def simulate(name, level, drive=CURVATURE, *, exhaust_center=EXHAUST_CENTER, observer=None,
+             modify_model=None):
     base_case = name.removesuffix(NO_DRIVE_SUFFIX)
     solid, field, offset = CASES[base_case]
     mesh, dt = LEVELS[level]
@@ -101,6 +102,8 @@ def simulate(name, level, drive=CURVATURE, *, exhaust_center=EXHAUST_CENTER, obs
     velocity, plasma_field = mhd.initial_state(grid)
     axis, _, _ = initial_target(grid, plasma_field, radius*(1+mhd.MASK_HALF_WIDTH))
     model = crossing_model(CrossIsland(axis, offset))
+    if modify_model is not None:
+        model = modify_model(model)
     state = (velocity, plasma_field, initial_heat(grid))
     evaluate = equations(grid, model, solid, field, drive if base_case == name else 0.,
                          exhaust_center=exhaust_center)

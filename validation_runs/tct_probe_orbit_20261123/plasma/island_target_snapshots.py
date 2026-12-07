@@ -20,7 +20,7 @@ def snapshot_path(cache, case, level):
     return cache / f"release_target_{case}_{level}.npz"
 
 
-def record(cache, case, level):
+def record(cache, case, level, *, base_case=None, modify_model=None):
     path = snapshot_path(cache, case, level)
     if path.is_file():
         return
@@ -35,7 +35,7 @@ def record(cache, case, level):
         exhaust.append(exhaust_profile(grid) * np.maximum(state[2] - HEAT_FLOOR, 0.))
         saved_times.append(time)
 
-    run = simulate(case, level, observer=observe)
+    run = simulate(base_case or case, level, observer=observe, modify_model=modify_model)
     np.testing.assert_allclose(saved_times, SNAPSHOT_TIMES, atol=1e-10, rtol=0.)
     time = np.array([row["time"] for row in run["rows"]])
     escaped = np.array([row["cumulative"]["exhaust"] for row in run["rows"]])
@@ -48,7 +48,10 @@ def record(cache, case, level):
     staged = path.with_name(f".{path.stem}-{os.getpid()}.npz")
     try:
         np.savez(staged, time=time, cumulative=escaped, exhaust_power=power, magnetic=magnetic,
-                 exhaust=exhaust, snapshot_time=saved_times)
+                 exhaust=exhaust, snapshot_time=saved_times,
+                 net_probe_work=run["rows"][-1]["cumulative"]["body_work"]
+                 - run["rows"][-1]["cumulative"]["penalty_slip"],
+                 budget_residual=run["energy_balance_error_fraction"], minimum_heat=run["minimum_heat"])
         staged.replace(path)
     finally:
         staged.unlink(missing_ok=True)
