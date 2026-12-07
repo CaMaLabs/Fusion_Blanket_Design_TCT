@@ -389,3 +389,31 @@ python3 plasma/island_actuation_topology.py --cache /tmp/tct-actuation --output 
 ```
 
 [Coarse actuation sweep](runs/island_actuation_screen.json) · [Refined actuation sweep](runs/island_actuation_refined.json) · [Magnetic-axis checks](runs/island_actuation_topology.json)
+
+## Stationary external-current fallback
+
+This screen keeps the pressure evolution, release window and absorbing-target calculation from the probe comparison. Two prescribed, stationary current layers sit 85 mm from the center on either side of the slab, with 7.5 mm Gaussian standard deviations. The current is the curl of a scalar pattern times the sheet-normal unit vector. The model computes its magnetic field by solving the periodic magnetostatic equation in Fourier space. It tests a field uniform along the guide direction in two polarities and in spatial quadrature, plus two polarities of a helical field with one period along the guide direction. All driven cases use the same peak midplane normal-field magnitude, 0.06 in model units, and fade to zero by 7.34 ms.
+
+The current-sheet diagnostic subtracts the prescribed magnetic field and measures the plasma current around the island. It compares full width at half maximum and the largest sampled peak current at 36 paired stations. A qualifying frame needs a mean width increase above 0.020%, after subtracting the error measured on the translated synthetic sheet, and a peak-current increase of at most 0.100%. The screen calls for three consecutive qualifying driven snapshots and checks that both peak power and eventual energy on the idealized targets stay at or below their matched baseline across the ten transport settings.
+
+Two additional fixed-field passes test a 45° shift of the base spatial pattern and an earlier shutoff at 5.71 ms. They use the same peak field as the first screen. The prescribed field enters the plasma Lorentz and induction terms through the total magnetic field. The slab model omits the coil circuit and its inductive electric field, conducting-wall screening, and divertor loads calibrated in physical units.
+
+| Refined field case | Total target energy | Peak target power across the ten transport settings | Qualifying driven snapshots |
+| --- | ---: | ---: | ---: |
+| Base spatial phase | +22.54% | +10.89% to +57.63% | 1 of 4 |
+| 45° shift | −1.94% | +0.22% to +7.23% | 0 of 4 |
+| 90° shift | −17.78% | −2.90% to +6.59% | 0 of 4 |
+| Earlier shutoff | +16.32% | +7.31% to +45.65% | 1 of 3 |
+| Helical, positive polarity | +1.90% | −3.11% to +2.75% | 0 of 4 |
+
+No drive met the joint criteria. The base phase widened the sheet by 0.78% at 2.04 ms on the finer mesh, while sampled peak current fell by 0.022%. At 3.67 ms the width change flipped from +1.71% on the coarse mesh to −0.29% on the refined mesh. The 90° shift reduced integrated target energy on both meshes, while on the finer mesh it narrowed the sheet by up to 16.67% during the pulse and raised the sampled peak current by up to 15.28% during the pulse. Its peak target power rose in some transport settings. The refined helical case had 35 paired stations at two sampled times, and those frames were ineligible.
+
+Run from the parent of this directory.
+
+```sh
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+python3 plasma/island_stationary_field.py --cache /tmp/tct-fixed-field --level 0 --output plasma/runs/island_stationary_field_screen.json
+python3 plasma/island_stationary_field.py --cache /tmp/tct-fixed-field --level 1 --cases fixed_positive fixed_quadrature fixed_intermediate fixed_early_shutoff helical_positive --output plasma/runs/island_stationary_field_refined.json
+```
+
+[Coarse stationary-field screen](runs/island_stationary_field_screen.json) · [Refined stationary-field runs](runs/island_stationary_field_refined.json)
