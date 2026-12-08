@@ -1,0 +1,60 @@
+job_id=20261208-164-native-retained-precision-audit
+started_utc=2026-12-08T13:35:26.883263Z
+head_before=01dfbb3758676002118dd4d4491b0c123f3f05ea
+TCT_RUNTIME repo=/home/ubuntu/work/openmc/sweep
+TCT_RUNTIME python=/home/ubuntu/work/openmc/sweep/.venv-dudson/bin/python
+TCT_RUNTIME python_version=3.14.4
+TCT_RUNTIME venv=/home/ubuntu/work/openmc/sweep/.venv-dudson
+TCT_RUNTIME tmpdir=/tmp/tct-ubuntu
+TCT_RUNTIME spack_env=m3dc1-deps
+{
+  "claim_boundary": "Retained native HDF5 extraction precision only; not independent int2 parity or continuum convergence.",
+  "classification": "M3DC1_NATIVE_RETAINED_PRECISION_AUDIT_INPUTS_MISSING",
+  "controller_in_loop_authority_established": false,
+  "frozen_gates_preserved": {
+    "Jpk_change_pct_le": 0.1,
+    "width_gain_pct_gt": 0.02
+  },
+  "fuel_track": "fuel_agnostic_control",
+  "ignition_or_net_power_validated": false,
+  "job_id": "20261208-164-native-retained-precision-audit",
+  "machine": "normalized-native-M3D-C1",
+  "missing_count": 924,
+  "missing_examples": [
+    "/tmp/m3dc1_tct_native_observables_157/baseline/C1.h5",
+    "/tmp/m3dc1_tct_native_observables_157/baseline/C1ke",
+    "/tmp/m3dc1_tct_native_observables_157/baseline/C1input",
+    "/tmp/m3dc1_tct_native_observables_157/baseline/run_status.txt",
+    "/tmp/m3dc1_tct_native_observables_157/baseline/time_000.h5",
+    "/tmp/m3dc1_tct_native_observables_157/baseline/time_001.h5",
+    "/tmp/m3dc1_tct_native_observables_157/baseline/time_002.h5",
+    "/tmp/m3dc1_tct_native_observables_157/baseline/time_003.h5",
+    "/tmp/m3dc1_tct_native_observables_157/baseline/time_004.h5",
+    "/tmp/m3dc1_tct_native_observables_157/baseline/time_005.h5",
+    "/tmp/m3dc1_tct_native_observables_157/baseline/time_006.h5",
+    "/tmp/m3dc1_tct_native_observables_157/baseline/time_007.h5",
+    "/tmp/m3dc1_tct_native_observables_157/baseline/time_008.h5",
+    "/tmp/m3dc1_tct_native_observables_157/baseline/time_009.h5",
+    "/tmp/m3dc1_tct_native_observables_157/baseline/time_010.h5",
+    "/tmp/m3dc1_tct_native_observables_157/baseline/time_011.h5",
+    "/tmp/m3dc1_tct_native_observables_157/baseline/time_012.h5",
+    "/tmp/m3dc1_tct_native_observables_157/baseline/time_013.h5",
+    "/tmp/m3dc1_tct_native_observables_157/baseline/time_014.h5",
+    "/tmp/m3dc1_tct_native_observables_157/baseline/time_015.h5",
+    "/tmp/m3dc1_tct_native_observables_157/baseline/time_016.h5",
+    "/tmp/m3dc1_tct_native_observables_157/baseline/time_017.h5",
+    "/tmp/m3dc1_tct_native_observables_157/baseline/time_018.h5",
+    "/tmp/m3dc1_tct_native_observables_157/baseline/time_019.h5"
+  ],
+  "parent_result_job_id": "20261122-161-native-observables-syntax-repair",
+  "pb11_fidelity_validated": false,
+  "physical_current_calibrated": false,
+  "schema_version": 1,
+  "shot_ids": [],
+  "solver_runs": 0,
+  "temporal_convergence_established": false,
+  "timestamp_utc": "2026-12-08T13:35:27.511708+00:00"
+}
+
+finished_utc=2026-12-08T13:35:27.548983Z
+return_code=0
