@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "job_id": "20261208-164-native-retained-precision-audit",
+  "processed_result_job_id": "20261208-164-native-retained-precision-audit",
+  "classification": "M3DC1_NATIVE_RETAINED_PRECISION_AUDIT_INPUTS_MISSING",
+  "fuel_track": "fuel_agnostic_control",
+  "machine": "normalized-native-M3D-C1",
+  "shot_ids": [],
+  "machine_receipt_blob_sha": "a1f2212f58ddd005175c232b93bf357c037a11c5",
+  "summary_sha256": "c85819b0b7fac78b9b9c334fba340ed5edf410d7320ec0f38aa47dafddff1a12",
+  "machine_log_sha256": "b27d8e68819e2285a3cabcabd255f83f7090cf8ed7fcaf555985d7b718c8da30",
+  "return_code": 0,
+  "elapsed_seconds": 0.6646852493286133,
+  "missing_count": 924,
+  "solver_runs": 0,
+  "frozen_width_gain_min_pct_exclusive": 0.02,
+  "frozen_jpk_increase_max_pct_inclusive": 0.1,
+  "scientific_interpretation": "Neutral; manifest, receipt, summary and log agree. All expected files absent at hardcoded paths; deletion versus alternate location not established. No extraction comparison or solver run. Preserve 161 negative.",
+  "claim_boundary": "No temporal convergence, independent int2 parity, physical current calibration, controller authority, p-B11 fidelity, ignition or net power established.",
+  "new_job_id": null,
+  "successor_status": "No later manifest in inventory. Next: recover local retained files if available, otherwise regenerate identical 157/161 cases in persistent storage with attestation and compare legacy/full precision on identical files; no external acquisition.",
+  "processed_utc": "2026-12-08T14:45:48.121Z"
+}
