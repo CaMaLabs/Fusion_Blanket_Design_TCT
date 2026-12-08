@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "job_id": "20261208-164-native-retained-precision-audit",
+  "parent_result_job_id": "20261122-161-native-observables-syntax-repair",
+  "enabled": true,
+  "kind": "bounded_native_retained_observable_precision_audit",
+  "runner": "tools/tct_mechanism_explorer/run_native_retained_precision_audit_164.sh",
+  "timeout_seconds": 7200,
+  "result_paths": [
+    "validation_runs/m3dc1_tct_native_retained_precision_164"
+  ],
+  "summary_path": "validation_runs/m3dc1_tct_native_retained_precision_164/summary.json",
+  "fuel_track": "fuel_agnostic_control",
+  "purpose": "Read-only retained 157/161 HDF5 extraction comparison: legacy versus 17-digit h5dump, matched frames, exact parent replay and zero gate; no solver execution or external acquisition. Missing retained files explicitly reported.",
+  "interpretation_contract": {
+    "zero_equivalence_tolerance": 1e-12,
+    "frozen_width_gain_min_pct_exclusive": 0.02,
+    "frozen_jpk_increase_max_pct_inclusive": 0.1,
+    "temporal_consistency_relative_change_max": 0.25,
+    "solver_runs": 0
+  }
+}
