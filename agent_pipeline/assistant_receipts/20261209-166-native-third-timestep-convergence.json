@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "job_id": "20261209-166-native-third-timestep-convergence",
+  "processed_result_job_id": "20261209-166-native-third-timestep-convergence",
+  "classification": "M3DC1_NATIVE_THIRD_TIMESTEP_DIAGNOSTIC_COMPLETE",
+  "fuel_track": "fuel_agnostic_control",
+  "machine": "normalized-native-M3D-C1",
+  "shot_ids": [],
+  "machine_receipt_blob_sha": "e6629f71ac8a671bc6b6c121ef24a13770649806",
+  "summary_blob_sha": "e51c70d2c625a78fecdec3d82d14241a8e969043",
+  "machine_log_sha256": "38b6a9a54f41810f943d34fc43e1226044da18262ad4530566e960969ed1a295",
+  "return_code": 0,
+  "elapsed_seconds": 2152.2049312591553,
+  "solver_runs": 6,
+  "missing_count": 0,
+  "zero_equivalence_max": 0,
+  "max_refined_width_gain_pct": 0.010453105314696329,
+  "frozen_gate_crossings": 0,
+  "fine_to_refined_consistency": {
+    "width_gain_pct": 4,
+    "Jpk_change_pct": 5,
+    "total": 12
+  },
+  "observed_order_valid_counts": {
+    "width_gain_pct": 4,
+    "Jpk_change_pct": 3
+  },
+  "scientific_interpretation": "Weakened authority; third timestep completed with exact zero equivalence and no missing outputs, but no frozen gate crossings or established temporal convergence. Preserve negative result.",
+  "claim_boundary": "Normalized native only; independent int2 parity, physical current calibration, closed-loop authority, p-B11 fidelity, ignition and net power unvalidated.",
+  "new_job_id": null,
+  "successor_status": "Prerequisite blocked for physical-current calibration; next justified diagnostic is retained-field spatial sampling/peak and width estimator sensitivity versus native integration, without new solver runs or threshold changes; not yet published.",
+  "processed_utc": "2026-12-09T23:25:10Z"
+}
