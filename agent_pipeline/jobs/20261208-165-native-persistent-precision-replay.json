@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "job_id": "20261208-165-native-persistent-precision-replay",
+  "parent_result_job_id": "20261208-164-native-retained-precision-audit",
+  "enabled": true,
+  "kind": "bounded_native_persistent_precision_replay",
+  "runner": "tools/tct_mechanism_explorer/run_native_persistent_precision_replay_165.sh",
+  "timeout_seconds": 21600,
+  "result_paths": [
+    "validation_runs/m3dc1_tct_native_persistent_precision_165"
+  ],
+  "summary_path": "validation_runs/m3dc1_tct_native_persistent_precision_165/summary.json",
+  "fuel_track": "fuel_agnostic_control",
+  "purpose": "Regenerate 157/161 native cases on persistent storage with pinned executable, compare legacy and 17-digit extraction on identical files and require parent replay. No external acquisition.",
+  "interpretation_contract": {
+    "zero_equivalence_tolerance": 1e-12,
+    "frozen_width_gain_min_pct_exclusive": 0.02,
+    "frozen_jpk_increase_max_pct_inclusive": 0.1,
+    "temporal_consistency_relative_change_max": 0.25,
+    "planned_solver_runs": 12,
+    "planned_time_frames": 876,
+    "external_data_acquisition": false
+  }
+}
