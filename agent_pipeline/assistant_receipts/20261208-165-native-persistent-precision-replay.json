@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "job_id": "20261208-165-native-persistent-precision-replay",
+  "processed_result_job_id": "20261208-165-native-persistent-precision-replay",
+  "classification": "M3DC1_NATIVE_PERSISTENT_PRECISION_REPLAY_COMPLETE",
+  "fuel_track": "fuel_agnostic_control",
+  "machine": "normalized-native-M3D-C1",
+  "shot_ids": [],
+  "machine_receipt_blob_sha": "5a7d6ca3c603a678a538b39f78845fd70bebaa92",
+  "summary_blob_sha": "14fa5db89ce0ec20fb021d894eb52754424763d5",
+  "machine_log_sha256": "e521de005bfd0529fc02f26b8451bd27fb5f0b0533b8328e6d9e665344d29220",
+  "return_code": 0,
+  "elapsed_seconds": 1658.7193131446838,
+  "solver_runs": 12,
+  "legacy_max_abs_effect_replay_error": 0,
+  "zero_equivalence_max": 0,
+  "full_precision_consistency_counts": {
+    "width_gain_pct": 5,
+    "Jpk_change_pct": 2
+  },
+  "max_fine_width_gain_pct": 0.008735199202104872,
+  "frozen_width_gain_min_pct_exclusive": 0.02,
+  "frozen_jpk_increase_max_pct_inclusive": 0.1,
+  "scientific_interpretation": "Weakened control authority; exact legacy replay and unchanged consistency counts under 17-digit extraction establish that extraction rounding is not the dominant cause of timestep sensitivity. Zero gate crossings. Native outputs retained.",
+  "claim_boundary": "No continuum convergence, independent int2 parity, physical current calibration, closed-loop authority, p-B11 fidelity, ignition or net power established.",
+  "new_job_id": null,
+  "successor_status": "No successor in reconciled branch delta. Next justified experiment: six identical cases at dt=0.00015625, 192 steps, full precision, three-level comparison; no external acquisition.",
+  "processed_utc": "2026-12-09T08:25:04Z"
+}
