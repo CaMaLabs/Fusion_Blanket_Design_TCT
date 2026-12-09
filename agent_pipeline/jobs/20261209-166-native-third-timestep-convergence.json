@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "job_id": "20261209-166-native-third-timestep-convergence",
+  "parent_result_job_id": "20261208-165-native-persistent-precision-replay",
+  "enabled": true,
+  "kind": "bounded_native_third_timestep_three_level_diagnostic",
+  "runner": "tools/tct_mechanism_explorer/run_native_third_timestep_convergence_166.sh",
+  "timeout_seconds": 21600,
+  "result_paths": [
+    "validation_runs/m3dc1_tct_native_third_timestep_166"
+  ],
+  "summary_path": "validation_runs/m3dc1_tct_native_third_timestep_166/summary.json",
+  "fuel_track": "fuel_agnostic_control",
+  "purpose": "Three-level normalized-native-M3D-C1 timestep sensitivity after 165 ruled out extraction rounding. Six matched native cases at dt=.00015625 for .03 normalized time, 192 steps; compare 17-digit extraction against exact attested parent 165 effects; no external intake, source or solver physics changes.",
+  "interpretation_contract": {
+    "parent_classification": "M3DC1_NATIVE_PERSISTENT_PRECISION_REPLAY_COMPLETE",
+    "expected_parent_summary_git_blob_sha": "14fa5db89ce0ec20fb021d894eb52754424763d5",
+    "expected_native_executable_sha256": "8282c940fe1692b3c40ed6d7ba4b56e96f7197ac0ea2b11cef109969dcb5f0ec",
+    "normalized_native_m3dc1_only": true,
+    "zero_equivalence_tolerance": 1e-12,
+    "frozen_width_gain_min_pct_exclusive": 0.02,
+    "frozen_jpk_increase_max_pct_inclusive": 0.1,
+    "temporal_consistency_relative_change_max": 0.25,
+    "planned_solver_runs": 6,
+    "planned_time_frames": 1158,
+    "refined_dt": 0.00015625,
+    "steps": 192,
+    "physical_end_time": 0.03,
+    "matched_cases": [
+      "baseline",
+      "same_mode_zero",
+      "neg_nominal",
+      "neg_double",
+      "pos_nominal",
+      "pos_double"
+    ],
+    "external_data_acquisition": false,
+    "minimum_persistent_free_bytes": 16106127360,
+    "physical_current_calibration_unvalidated": true,
+    "controller_in_loop_unvalidated": true,
+    "pb11_fidelity_unvalidated": true,
+    "continuum_convergence_not_assumed": true
+  }
+}
