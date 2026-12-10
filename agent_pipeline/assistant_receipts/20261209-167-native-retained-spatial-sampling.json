@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "job_id": "20261209-167-native-retained-spatial-sampling",
+  "processed_result_job_id": "20261209-167-native-retained-spatial-sampling",
+  "classification": "M3DC1_NATIVE_RETAINED_SPATIAL_SAMPLING_DIAGNOSTIC_COMPLETE",
+  "fuel_track": "fuel_agnostic_control",
+  "machine": "normalized-native-M3D-C1",
+  "shot_ids": [],
+  "machine_receipt_blob_sha": "bcbf51c575c7529fa3fd495b17777c282d0f58a6",
+  "summary_blob_sha": "d1eb4a36090584c9a4009e5eca963a51ee6e6180",
+  "machine_log_sha256": "ea54483cb9b62a223459fdd19f29ccf9d996452bb60dccca1d1b5cc04fe17cee",
+  "return_code": 0,
+  "verified_frames": 54,
+  "solver_runs": 0,
+  "zero_equivalence_max": 0,
+  "canonical_replay_max_abs_error": 3.3160973966772644e-14,
+  "canonical_gate_crossings": {
+    "coarse": 0,
+    "fine": 0,
+    "refined": 0
+  },
+  "max_alternative_width_gain_pct": 0.016219752930824234,
+  "canonical_max_width_gain_pct": 0.010453105314677387,
+  "scientific_interpretation": "Spatial sampling materially affects estimated width and consistency; no tested variant reaches frozen width threshold. Weakened demonstrated control authority, not proof of solver integration error or absence of physical mechanism.",
+  "claim_boundary": "Retained element-centroid sampling only; independent quadrature and mesh convergence not established; physical current calibration, closed-loop authority, p-B11 fidelity, ignition and net power unvalidated.",
+  "new_job_id": null,
+  "successor_status": "No outstanding successor in inventory. Next justified diagnostic: independent native finite-element quadrature versus centroid extraction, with fixed ROI and canonical replay, subject to installed solver interface and retained data availability. Preserve gates; no external intake.",
+  "processed_utc": "2026-12-10T03:25:04Z"
+}
