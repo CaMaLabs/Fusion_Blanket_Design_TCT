@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "job_id": "20261212-170-native-quadrature-stability",
+  "parent_result_job_id": "20261212-169-native-clipped-roi",
+  "enabled": true,
+  "kind": "retained_native_quadrature_stability_diagnostic",
+  "runner": "tools/tct_mechanism_explorer/run_native_quadrature_stability_170.sh",
+  "timeout_seconds": 7200,
+  "result_paths": [
+    "validation_runs/m3dc1_tct_native_quadrature_stability_170"
+  ],
+  "summary_path": "validation_runs/m3dc1_tct_native_quadrature_stability_170/summary.json",
+  "fuel_track": "fuel_agnostic_control",
+  "purpose": "Replay clipped order 64 and compare 96/128 to isolate remaining absolute-current quadrature sensitivity before any peak certification or timestep progression; no solver runs or gate promotion."
+}
