@@ -1,0 +1,125 @@
+job_id=20261212-168-native-polynomial-quadrature
+started_utc=2026-12-12T20:02:08.551425Z
+head_before=14d4407cb727991989c1b60525f336c29fc19575
+TCT_RUNTIME repo=/home/ubuntu/work/openmc/sweep
+TCT_RUNTIME python=/home/ubuntu/work/openmc/sweep/.venv-dudson/bin/python
+TCT_RUNTIME python_version=3.14.4
+TCT_RUNTIME venv=/home/ubuntu/work/openmc/sweep/.venv-dudson
+TCT_RUNTIME tmpdir=/tmp/tct-ubuntu
+TCT_RUNTIME spack_env=m3dc1-deps
+coarse/0.01 baseline PASS
+coarse/0.01 same_mode_zero PASS
+coarse/0.01 neg_nominal PASS
+coarse/0.01 neg_double PASS
+coarse/0.01 pos_nominal PASS
+coarse/0.01 pos_double PASS
+coarse/0.02 baseline PASS
+coarse/0.02 same_mode_zero PASS
+coarse/0.02 neg_nominal PASS
+coarse/0.02 neg_double PASS
+coarse/0.02 pos_nominal PASS
+coarse/0.02 pos_double PASS
+coarse/0.03 baseline PASS
+coarse/0.03 same_mode_zero PASS
+coarse/0.03 neg_nominal PASS
+coarse/0.03 neg_double PASS
+coarse/0.03 pos_nominal PASS
+coarse/0.03 pos_double PASS
+fine/0.01 baseline PASS
+fine/0.01 same_mode_zero PASS
+fine/0.01 neg_nominal PASS
+fine/0.01 neg_double PASS
+fine/0.01 pos_nominal PASS
+fine/0.01 pos_double PASS
+fine/0.02 baseline PASS
+fine/0.02 same_mode_zero PASS
+fine/0.02 neg_nominal PASS
+fine/0.02 neg_double PASS
+fine/0.02 pos_nominal PASS
+fine/0.02 pos_double PASS
+fine/0.03 baseline PASS
+fine/0.03 same_mode_zero PASS
+fine/0.03 neg_nominal PASS
+fine/0.03 neg_double PASS
+fine/0.03 pos_nominal PASS
+fine/0.03 pos_double PASS
+refined/0.01 baseline PASS
+refined/0.01 same_mode_zero PASS
+refined/0.01 neg_nominal PASS
+refined/0.01 neg_double PASS
+refined/0.01 pos_nominal PASS
+refined/0.01 pos_double PASS
+refined/0.02 baseline PASS
+refined/0.02 same_mode_zero PASS
+refined/0.02 neg_nominal PASS
+refined/0.02 neg_double PASS
+refined/0.02 pos_nominal PASS
+refined/0.02 pos_double PASS
+refined/0.03 baseline PASS
+refined/0.03 same_mode_zero PASS
+refined/0.03 neg_nominal PASS
+refined/0.03 neg_double PASS
+refined/0.03 pos_nominal PASS
+refined/0.03 pos_double PASS
+
+CLASSIFICATION: M3DC1_NATIVE_POLYNOMIAL_QUADRATURE_DIAGNOSTIC_COMPLETE
+VERIFIED FRAMES: 54
+
+ coarse/0.01
+neg_nominal width=+0.00264893% Jpk=+0.00319688% width_quad_delta=6.6029527e-06 Jpk_quad_delta=0.00056337193
+neg_double width=+0.00685386% Jpk=+0.00439009% width_quad_delta=4.034773e-05 Jpk_quad_delta=0.0012065093
+pos_nominal width=-0.00249507% Jpk=+0.00063706% width_quad_delta=0.00012705352 Jpk_quad_delta=0.00031701178
+pos_double width=-0.00362202% Jpk=-0.00061656% width_quad_delta=0.00017477455 Jpk_quad_delta=0.0016878613
+
+ coarse/0.02
+neg_nominal width=+0.00110185% Jpk=+0.00816674% width_quad_delta=4.3383696e-05 Jpk_quad_delta=0.0005396927
+neg_double width=+0.00206668% Jpk=+0.00990575% width_quad_delta=0.00010724871 Jpk_quad_delta=0.00036463163
+pos_nominal width=-0.00116296% Jpk=-0.01213489% width_quad_delta=2.4002846e-06 Jpk_quad_delta=0.00073705509
+pos_double width=-0.00057232% Jpk=-0.02055135% width_quad_delta=2.3901375e-05 Jpk_quad_delta=0.00081250516
+
+ coarse/0.03
+neg_nominal width=+0.00074056% Jpk=-0.00120132% width_quad_delta=4.9511459e-07 Jpk_quad_delta=2.7952835e-06
+neg_double width=-0.00055603% Jpk=-0.00328605% width_quad_delta=5.4924612e-06 Jpk_quad_delta=0.00033542805
+pos_nominal width=-0.00216228% Jpk=+0.00257929% width_quad_delta=2.0322498e-05 Jpk_quad_delta=4.326916e-05
+pos_double width=+0.00008905% Jpk=+0.00408077% width_quad_delta=6.3125244e-05 Jpk_quad_delta=0.00035048228
+
+ fine/0.01
+neg_nominal width=+0.00019132% Jpk=+0.00699540% width_quad_delta=2.1359585e-06 Jpk_quad_delta=0.0002798803
+neg_double width=+0.00799234% Jpk=+0.00814663% width_quad_delta=5.7685342e-05 Jpk_quad_delta=0.00026569552
+pos_nominal width=-0.00218758% Jpk=-0.00600281% width_quad_delta=0.00010683114 Jpk_quad_delta=0.00013349985
+pos_double width=-0.00420129% Jpk=-0.01644470% width_quad_delta=0.00017696474 Jpk_quad_delta=0.00020376112
+
+ fine/0.02
+neg_nominal width=+0.00033750% Jpk=+0.00686553% width_quad_delta=9.4026062e-07 Jpk_quad_delta=0.00042953132
+neg_double width=+0.00263645% Jpk=+0.02799807% width_quad_delta=6.3257065e-05 Jpk_quad_delta=0.001615992
+pos_nominal width=-0.00116650% Jpk=-0.01199572% width_quad_delta=9.6986164e-06 Jpk_quad_delta=0.00073426949
+pos_double width=-0.00264808% Jpk=-0.03993468% width_quad_delta=1.3646678e-05 Jpk_quad_delta=0.0022235123
+
+ fine/0.03
+neg_nominal width=+0.00035443% Jpk=-0.00238638% width_quad_delta=3.6730188e-06 Jpk_quad_delta=1.8473625e-05
+neg_double width=+0.00179964% Jpk=-0.00367980% width_quad_delta=3.2179277e-07 Jpk_quad_delta=0.00030564202
+pos_nominal width=+0.00019856% Jpk=-0.00004224% width_quad_delta=3.354823e-05 Jpk_quad_delta=1.1398904e-08
+pos_double width=-0.00038634% Jpk=-0.00066792% width_quad_delta=7.6405288e-05 Jpk_quad_delta=7.0324446e-05
+
+ refined/0.01
+neg_nominal width=-0.00005626% Jpk=+0.01073160% width_quad_delta=6.8493071e-06 Jpk_quad_delta=0.00050982238
+neg_double width=+0.01002306% Jpk=+0.00224623% width_quad_delta=4.9717022e-05 Jpk_quad_delta=2.0619774e-05
+pos_nominal width=-0.00189819% Jpk=-0.01191972% width_quad_delta=5.1075857e-05 Jpk_quad_delta=0.00019228174
+pos_double width=-0.00457253% Jpk=+0.00141803% width_quad_delta=0.0002443241 Jpk_quad_delta=0.00012013149
+
+ refined/0.02
+neg_nominal width=+0.00047855% Jpk=+0.01421309% width_quad_delta=2.7302858e-06 Jpk_quad_delta=0.00088021495
+neg_double width=+0.00167343% Jpk=+0.00955373% width_quad_delta=7.2477243e-05 Jpk_quad_delta=0.00034936169
+pos_nominal width=-0.00145704% Jpk=-0.02050839% width_quad_delta=1.5652214e-05 Jpk_quad_delta=0.0011228134
+pos_double width=-0.00251245% Jpk=-0.02849244% width_quad_delta=3.834493e-05 Jpk_quad_delta=0.0015709402
+
+ refined/0.03
+neg_nominal width=+0.00057553% Jpk=+0.00099185% width_quad_delta=3.2811953e-06 Jpk_quad_delta=1.3060837e-05
+neg_double width=+0.00003326% Jpk=-0.00481431% width_quad_delta=2.6692117e-05 Jpk_quad_delta=0.00035211456
+pos_nominal width=+0.00005628% Jpk=-0.00056520% width_quad_delta=1.7162399e-05 Jpk_quad_delta=5.3491609e-05
+pos_double width=-0.00510474% Jpk=+0.00697899% width_quad_delta=6.8085813e-05 Jpk_quad_delta=0.00019614066
+
+Saved: /home/ubuntu/work/openmc/sweep/validation_runs/m3dc1_tct_native_quadrature_168/summary.json
+
+finished_utc=2026-12-12T20:04:11.273323Z
+return_code=0
