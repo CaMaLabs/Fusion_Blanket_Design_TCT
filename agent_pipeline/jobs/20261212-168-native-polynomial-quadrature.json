@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "job_id": "20261212-168-native-polynomial-quadrature",
+  "parent_result_job_id": "20261209-167-native-retained-spatial-sampling",
+  "enabled": true,
+  "kind": "retained_native_polynomial_quadrature_diagnostic",
+  "runner": "tools/tct_mechanism_explorer/run_native_polynomial_quadrature_168.sh",
+  "timeout_seconds": 7200,
+  "result_paths": [
+    "validation_runs/m3dc1_tct_native_quadrature_168"
+  ],
+  "summary_path": "validation_runs/m3dc1_tct_native_quadrature_168/summary.json",
+  "fuel_track": "fuel_agnostic_control",
+  "purpose": "Reproduce locally completed experiment 168 using the existing local diagnostic; attest source and retain formal machine receipt before exact ROI clipping successor. No solver runs or gate promotion."
+}
