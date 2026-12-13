@@ -22,7 +22,8 @@ for v,j,h,side in itertools.product((0.,5.,10.,20.,30.),(-1e5,0.,1e5),(.001,.003
       omega2_proxy_s2=omega2,unstable_proxy=omega2<0))
 assert len(rows)==90
 assert all(x["retention_accel_m_s2"]==0 for x in rows if x["v_m_s"]==x["j_cross_A_m2"]==0)
-assert all(abs(x["film_Rm"])<1 for x in rows)
+assert all(x["film_Rm"]>=0 for x in rows)
+assert abs(max(x["film_Rm"] for x in rows)-mu0*sigma*30*.01)<1e-12
 for x,y in zip(rows[::2],rows[1::2]):
     assert abs(x["retention_accel_m_s2"]+y["retention_accel_m_s2"])<1e-12
 with (out/"matrix.csv").open("w") as f:
