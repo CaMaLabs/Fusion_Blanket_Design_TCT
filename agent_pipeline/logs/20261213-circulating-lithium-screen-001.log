@@ -1,0 +1,29 @@
+job_id=20261213-circulating-lithium-screen-001
+started_utc=2026-12-13T20:34:53.189491Z
+head_before=38971857c0105d2bed0251d03605e37036c13e7c
+TCT_RUNTIME repo=/home/ubuntu/work/openmc/sweep
+TCT_RUNTIME python=/home/ubuntu/work/openmc/sweep/.venv-dudson/bin/python
+TCT_RUNTIME python_version=3.14.4
+TCT_RUNTIME venv=/home/ubuntu/work/openmc/sweep/.venv-dudson
+TCT_RUNTIME tmpdir=/tmp/tct-ubuntu
+TCT_RUNTIME spack_env=m3dc1-deps
+{
+  "classification": "CIRCULATING_LITHIUM_LOCAL_SCALE_SCREEN_ONLY",
+  "cases": 90,
+  "assumptions": {
+    "rho_kg_m3": 500.0,
+    "conductivity_S_m": 3000000.0,
+    "surface_tension_N_m": 0.4,
+    "major_radius_m": 3.0,
+    "toroidal_B_T": 5.0,
+    "illustrative_wavelength_m": 0.05
+  },
+  "controls": "stationary, flow only, current only, combined; both radial wall signs",
+  "max_film_Rm": 1.1309733552923256,
+  "max_local_sheet_field_T": 0.0012566370614359175,
+  "unstable_proxy_cases": 39,
+  "claim_boundary": "Illustrative local planar inviscid deep-fluid dispersion and imposed-current scales, not finite-film MHD, no splash or plasma prediction. No current closure, wall wetting, shear, gravity, poloidal field or power balance. Next: finite film/free-surface MHD with realistic boundary conditions and disturbance controls."
+}
+
+finished_utc=2026-12-13T20:34:53.905618Z
+return_code=0
