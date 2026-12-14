@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "job_id": "20261214-171-native-polynomial-peak-bound",
+  "parent_result_job_id": "20261212-170-native-quadrature-stability",
+  "enabled": true,
+  "kind": "retained_native_polynomial_peak_bound_diagnostic",
+  "runner": "tools/tct_mechanism_explorer/run_native_polynomial_peak_bound_171.sh",
+  "timeout_seconds": 7200,
+  "result_paths": [
+    "validation_runs/m3dc1_tct_native_polynomial_peak_bound_171"
+  ],
+  "summary_path": "validation_runs/m3dc1_tct_native_polynomial_peak_bound_171/summary.json",
+  "fuel_track": "fuel_agnostic_control",
+  "purpose": "Use retained M3D-C1 polynomial fields and clipped ROI to calculate degree-5 Bernstein peak enclosures, explicit half-ULP coefficient effects and case/control Jpk intervals. Validate all 54 frames and refine strongest response. No new solver runs, physical calibration or gate promotion."
+}
