@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "job_id": "20261214-171-native-polynomial-peak-bound",
+  "processed_result_job_id": "20261214-171-native-polynomial-peak-bound",
+  "classification": "M3DC1_NATIVE_POLYNOMIAL_PEAK_BOUND_DIAGNOSTIC_COMPLETE",
+  "fuel_track": "fuel_agnostic_control",
+  "machine": "normalized-native-M3D-C1",
+  "shot_ids": [],
+  "machine_receipt_blob_sha": "e24f715fff5df80748f10096483a7895511b3ce5",
+  "summary_blob_sha": "ecc8eb3284b45b1ff271d6e9ef210c1870a3ca66",
+  "machine_log_sha256": "0688375c2aab939eb714c3dd52e97b207fba8192a3bd6e1ccdd4beea2ad6da5d",
+  "return_code": 0,
+  "verified_frames": 54,
+  "solver_runs": 0,
+  "zero_equivalence_max": 0,
+  "elapsed_seconds": 19.854395389556885,
+  "peak_effect_interval_pct": {
+    "lower": -3.9435806928061257,
+    "upper": 4.110236591301852,
+    "sampled": 0.0021898387579710743
+  },
+  "scientific_interpretation": "Diagnostic completed; approximate peak enclosure too wide to establish +0.10% Jpk gate. Neutral for physical mechanism; prior directional response and subthreshold widening unchanged. No formal peak certification.",
+  "claim_boundary": "Stored geometry only; no directed-rounding certificate, mesh-coordinate uncertainty, temporal/mesh convergence, physical calibration, controller authority, p-B11 fidelity, ignition or net power.",
+  "new_job_id": null,
+  "successor_status": "No successor in complete inventory. Next focused diagnostic: adaptive peak-bound refinement; reconcile acknowledgement first.",
+  "processed_utc": "2026-12-15T01:25:04Z"
+}
