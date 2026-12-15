@@ -1,0 +1,37 @@
+{
+  "branch": "agent/tct-pulse-train-audit",
+  "elapsed_seconds": 13.84617018699646,
+  "error": null,
+  "finished_utc": "2026-12-15T06:27:16.895787Z",
+  "git_artifact_policy": {
+    "local_only_omitted_count": 0,
+    "local_only_omitted_files": [],
+    "max_file_bytes": 99614720,
+    "max_total_bytes": 268435456,
+    "selected_result_bytes": 0,
+    "selected_result_files": []
+  },
+  "head_before": "e4e1b16affd052f4e51a3f7bdf857b32d9aceb04",
+  "host": "ubuntu",
+  "job_file": "agent_pipeline/jobs/20261215-172-native-adaptive-peak-bound.json",
+  "job_id": "20261215-172-native-adaptive-peak-bound",
+  "log_path": "agent_pipeline/logs/20261215-172-native-adaptive-peak-bound.log",
+  "log_sha256": "7e32fd4b9d350f6672c1588eab22087697b3c7483b7886eeefea3b52e9c15fd4",
+  "platform": "Linux-7.0.0-14-generic-x86_64-with-glibc2.43",
+  "python": "3.14.4",
+  "result_paths": [
+    "validation_runs/m3dc1_tct_native_adaptive_peak_bound_172"
+  ],
+  "return_code": 1,
+  "runner": "tools/tct_mechanism_explorer/run_native_adaptive_peak_bound_172.sh",
+  "runner_sha256": "ad08e7118834c09877ed8db2397054a9440a74591949a95985c0bf9e4e7ce8a7",
+  "runtime_wrapper": "tools/agent_pipeline/run_tct_job.sh",
+  "runtime_wrapper_sha256": "494e9bf2fe9d3c693545d715f909a662a0c7718735aee544bed3f45bf5c336d8",
+  "schema_version": 1,
+  "started_utc": "2026-12-15T06:27:03.047574Z",
+  "success": false,
+  "summary": null,
+  "summary_path": "validation_runs/m3dc1_tct_native_adaptive_peak_bound_172/summary.json",
+  "summary_sha256": null,
+  "timed_out": false
+}

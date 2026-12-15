@@ -1,0 +1,38 @@
+job_id=20261215-172-native-adaptive-peak-bound
+started_utc=2026-12-15T06:27:03.047574Z
+head_before=e4e1b16affd052f4e51a3f7bdf857b32d9aceb04
+TCT_RUNTIME repo=/home/ubuntu/work/openmc/sweep
+TCT_RUNTIME python=/home/ubuntu/work/openmc/sweep/.venv-dudson/bin/python
+TCT_RUNTIME python_version=3.14.4
+TCT_RUNTIME venv=/home/ubuntu/work/openmc/sweep/.venv-dudson
+TCT_RUNTIME tmpdir=/tmp/tct-ubuntu
+TCT_RUNTIME spack_env=m3dc1-deps
+coarse/0.01 PASS
+coarse/0.02 PASS
+coarse/0.03 PASS
+fine/0.01 PASS
+fine/0.02 PASS
+fine/0.03 PASS
+refined/0.01 PASS
+refined/0.02 PASS
+refined/0.03 PASS
+Traceback (most recent call last):
+  File "<stdin>", line 185, in <module>
+  File "/usr/lib/python3.14/json/__init__.py", line 242, in dumps
+    **kw).encode(obj)
+          ~~~~~~^^^^^
+  File "/usr/lib/python3.14/json/encoder.py", line 202, in encode
+    chunks = self.iterencode(o, _one_shot=True)
+  File "/usr/lib/python3.14/json/encoder.py", line 263, in iterencode
+    return _iterencode(o, 0)
+  File "/usr/lib/python3.14/json/encoder.py", line 182, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+                    f'is not JSON serializable')
+TypeError: Object of type bool is not JSON serializable
+when serializing dict item 'target_met'
+when serializing dict item 'baseline'
+when serializing dict item 'coarse/0.01'
+when serializing dict item 'frames'
+
+finished_utc=2026-12-15T06:27:16.895677Z
+return_code=1
