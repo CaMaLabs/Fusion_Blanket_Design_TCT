@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "job_id": "20261215-172-native-adaptive-peak-bound",
+  "processed_result_job_id": "20261215-172-native-adaptive-peak-bound",
+  "classification": "PIPELINE_SERIALIZATION_FAILURE",
+  "fuel_track": "fuel_agnostic_control",
+  "machine": "normalized-native-M3D-C1",
+  "shot_ids": [],
+  "machine_receipt_blob_sha": "b25a1fd938c8ffb3be7a11cf81cc0f8553a8d12c",
+  "machine_log_sha256": "7e32fd4b9d350f6672c1588eab22087697b3c7483b7886eeefea3b52e9c15fd4",
+  "return_code": 1,
+  "summary_blob_sha": null,
+  "existing_standalone_retry": {
+    "job_id": "20261215-172b-native-adaptive-peak-bound",
+    "classification": "M3DC1_NATIVE_ADAPTIVE_PEAK_BOUND_DIAGNOSTIC_COMPLETE",
+    "summary_blob_sha": "5bcf856aac932ba1fec706858a208030c6e8dbdb",
+    "summary_path": "validation_runs/m3dc1_tct_native_adaptive_peak_bound_172b/summary.json",
+    "verified_frames": 54,
+    "solver_runs": 0,
+    "max_zero_equivalence": 0,
+    "peak_effect_interval_pct": {
+      "lower": -0.04283622903826778,
+      "upper": 0.03165438923860009
+    },
+    "width_gate_crossings_promoted": 0
+  },
+  "scientific_interpretation": "Original worker completed nine frame groups but failed JSON serialization at target_met; no original summary. Standalone retry supplies equivalent diagnostic evidence, not a machine receipt for 172b. Approximate peak intervals all below +0.10% upper gate, but no formal peak certification or gate promotion. Neutral for physical control authority.",
+  "claim_boundary": "Stored geometry only; no directed rounding, mesh-coordinate uncertainty, temporal convergence, physical calibration, controller authority, p-B11 fidelity, ignition or net power.",
+  "new_job_id": null,
+  "successor_status": "No pending manifest in reconciled inventory; standalone 172b already exists, do not duplicate repair. Next assess residual integration sensitivity using existing diagnostics.",
+  "processed_utc": "2026-12-16T08:25:04Z"
+}
