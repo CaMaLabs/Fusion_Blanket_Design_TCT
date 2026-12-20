@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "job_id": "20261220-173-native-residual-integration",
+  "parent_result_job_id": "20261215-172-native-adaptive-peak-bound",
+  "enabled": true,
+  "kind": "retained_native_residual_integration_sensitivity",
+  "runner": "tools/tct_mechanism_explorer/run_native_residual_integration_173.sh",
+  "timeout_seconds": 600,
+  "result_paths": [
+    "validation_runs/m3dc1_tct_native_residual_integration_173"
+  ],
+  "summary_path": "validation_runs/m3dc1_tct_native_residual_integration_173/summary.json",
+  "fuel_track": "fuel_agnostic_control",
+  "purpose": "Compare three matched native timestep levels conditional on existing 172b approximate peak intervals and 170 empirical width quadrature envelopes. Separate extraction sensitivity from residual timestep differences; preserve frozen gates, no new solver runs or external intake.",
+  "interpretation_contract": {
+    "standalone_parent_evidence": "20261215-172b-native-adaptive-peak-bound",
+    "expected_peak_summary_sha256": "60126207220c1485e7ee1d60424c361ad9503807f34b7a513230ea1ca28791f5",
+    "expected_width_summary_sha256": "f95b57438ea366d31ad0836507b5743a102525785e26dad2ac54359957a00bff",
+    "width_gain_pct_gt": 0.02,
+    "Jpk_change_pct_le": 0.1,
+    "zero_equivalence_abs_le": 1e-12,
+    "relative_consistency_le": 0.25,
+    "planned_solver_runs": 0,
+    "normalized_native_only": true,
+    "external_data_acquisition": false,
+    "gate_promotion": false
+  }
+}
