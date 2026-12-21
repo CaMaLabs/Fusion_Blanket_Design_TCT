@@ -1,0 +1,75 @@
+{
+  "branch": "agent/tct-pulse-train-audit",
+  "elapsed_seconds": 0.9657633304595947,
+  "error": null,
+  "finished_utc": "2026-12-21T20:57:51.663115Z",
+  "git_artifact_policy": {
+    "local_only_omitted_count": 0,
+    "local_only_omitted_files": [],
+    "max_file_bytes": 99614720,
+    "max_total_bytes": 268435456,
+    "selected_result_bytes": 1793,
+    "selected_result_files": [
+      "validation_runs/m3dc1_tct_native_fourth_timestep_174/summary.json"
+    ]
+  },
+  "head_before": "a429dc8c79a036e4a591c608201beaff31f8e8e5",
+  "host": "ubuntu",
+  "job_file": "agent_pipeline/jobs/20261221-174-native-fourth-timestep-fixed-extraction.json",
+  "job_id": "20261221-174-native-fourth-timestep-fixed-extraction",
+  "log_path": "agent_pipeline/logs/20261221-174-native-fourth-timestep-fixed-extraction.log",
+  "log_sha256": "c1daf684c0e88e24b6fe51ea9971829953345abea1bf739499a3e2fa3abb3fb9",
+  "platform": "Linux-7.0.0-14-generic-x86_64-with-glibc2.43",
+  "python": "3.14.4",
+  "result_paths": [
+    "validation_runs/m3dc1_tct_native_fourth_timestep_174"
+  ],
+  "return_code": 1,
+  "runner": "tools/tct_mechanism_explorer/run_native_fourth_timestep_fixed_extraction_174.sh",
+  "runner_sha256": "da46ed515ffa1a502ed454993e00ae31f17aadf8b0db94405647ef93ab0affba",
+  "runtime_wrapper": "tools/agent_pipeline/run_tct_job.sh",
+  "runtime_wrapper_sha256": "494e9bf2fe9d3c693545d715f909a662a0c7718735aee544bed3f45bf5c336d8",
+  "schema_version": 1,
+  "started_utc": "2026-12-21T20:57:50.696394Z",
+  "success": false,
+  "summary": {
+    "claim_boundary": "Focused fourth timestep for strongest refined width case only. Same clipped 64/96/128 quadrature and approximate adaptive peak bounds; no continuum or full-case convergence, directed-rounding certificate, physical calibration, closed-loop authority, or gate promotion.",
+    "classification": "M3DC1_NATIVE_FOURTH_TIMESTEP_FIXED_EXTRACTION_PIPELINE_BLOCKED",
+    "controller_in_loop_authority_established": false,
+    "dt": 7.8125e-05,
+    "effects": {},
+    "extractor_sha256": {
+      "tools/tct_mechanism_explorer/run_native_adaptive_peak_bound_172.sh": "ad08e7118834c09877ed8db2397054a9440a74591949a95985c0bf9e4e7ce8a7",
+      "tools/tct_mechanism_explorer/run_native_quadrature_stability_170.sh": "43a8b47f79d6c58d53a79b5b0610fbdcaff49fafdd945363d769b63b144684bd",
+      "validation_runs/m3dc1_tct_native_quadrature_168/diagnostic_source.py": "0c8babec7fcde3bf1811c396d712a50c0b25e43d3c86f7fc564bfaaed5303795"
+    },
+    "frames": {},
+    "frozen_gates": {
+      "Jpk_change_pct_le": 0.1,
+      "pairwise_relative_consistency_le": 0.25,
+      "width_gain_pct_gt": 0.02,
+      "zero_equivalence_abs_le": 1e-12
+    },
+    "fuel_track": "fuel_agnostic_control",
+    "ignition_or_net_power_validated": false,
+    "job_id": "20261221-174-native-fourth-timestep-fixed-extraction",
+    "machine": "normalized-native-M3D-C1",
+    "native_cases": [],
+    "parent_result_job_id": "20261220-173-native-residual-integration",
+    "pb11_fidelity_validated": false,
+    "peak_current_certified": false,
+    "physical_current_calibrated": false,
+    "pipeline_error": "RuntimeError: PERSISTENT_DISK_SPACE_BELOW_15_GIB",
+    "retained_hashes": {},
+    "schema_version": 1,
+    "shot_ids": [],
+    "solver_runs": 0,
+    "steps": 384,
+    "temporal_convergence_established": false,
+    "width_gate_crossings_promoted": 0,
+    "zero_equivalence": {}
+  },
+  "summary_path": "validation_runs/m3dc1_tct_native_fourth_timestep_174/summary.json",
+  "summary_sha256": "66bdfa3d861181b5f63e72f93e9c05bc9242a4a1311d5f589e927f4e154626fd",
+  "timed_out": false
+}
