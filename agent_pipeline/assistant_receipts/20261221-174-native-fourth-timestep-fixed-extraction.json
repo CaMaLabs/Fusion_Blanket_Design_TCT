@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "job_id": "20261221-174-native-fourth-timestep-fixed-extraction",
+  "processed_result_job_id": "20261221-174-native-fourth-timestep-fixed-extraction",
+  "classification": "M3DC1_NATIVE_FOURTH_TIMESTEP_FIXED_EXTRACTION_PIPELINE_BLOCKED",
+  "fuel_track": "fuel_agnostic_control",
+  "machine": "normalized-native-M3D-C1",
+  "shot_ids": [],
+  "machine_receipt_blob_sha": "cdae7bf8a671a5c664ba2b61c944f7d54fefed21",
+  "summary_blob_sha": "4f6bb90c0bf2a8d7e60bff502387d8e8a3fdc894",
+  "return_code": 1,
+  "solver_runs": 0,
+  "pipeline_error": "RuntimeError: PERSISTENT_DISK_SPACE_BELOW_15_GIB",
+  "elapsed_seconds": 0.9657633304595947,
+  "scientific_interpretation": "Neutral: pre-solver storage guard stopped execution; no scientific result. Publication and worker receipt handoff succeeded.",
+  "frozen_gates": {
+    "width_gain_pct_gt": 0.02,
+    "Jpk_change_pct_le": 0.1,
+    "zero_equivalence_abs_le": 1e-12,
+    "pairwise_relative_consistency_le": 0.25
+  },
+  "claim_boundary": "No temporal convergence, physical calibration, controller authority, p-B11 fidelity, ignition or net power. No external intake.",
+  "new_job_id": null,
+  "successor_status": "No outstanding successor. Await verified storage recovery or adequate alternate persistent storage; preserve retained native outputs and 15 GiB safeguard.",
+  "processed_utc": "2026-12-22T11:25:02Z"
+}
