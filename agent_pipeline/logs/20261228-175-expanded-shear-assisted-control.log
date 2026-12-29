@@ -1,0 +1,53 @@
+job_id=20261228-175-expanded-shear-assisted-control
+started_utc=2026-12-29T01:05:14.897846Z
+head_before=6fcf2125f0b405e46d85e5a9987ed046cce1b046
+TCT_RUNTIME repo=/home/ubuntu/work/openmc/sweep
+TCT_RUNTIME python=/home/ubuntu/work/openmc/sweep/.venv-dudson/bin/python
+TCT_RUNTIME python_version=3.14.4
+TCT_RUNTIME venv=/home/ubuntu/work/openmc/sweep/.venv-dudson
+TCT_RUNTIME tmpdir=/tmp/tct-ubuntu
+TCT_RUNTIME spack_env=m3dc1-deps
+{
+  "classification": "TCT_EXPANDED_SHEAR_REDUCED_HYPOTHESIS_SCREEN_COMPLETE",
+  "parameter_cases": 1152,
+  "reduced_integrations": 2304,
+  "zero_equivalence_max_abs": 0.0,
+  "null_coupling_turbulence_error": 0.0,
+  "timestep_max_abs_error": 0.0005750950640033281,
+  "timestep_screen_decision_disagreements": 0,
+  "screen_counts": {
+    "heat_only": {
+      "tested": 144,
+      "sustained": 0,
+      "feedback_specific": 0
+    },
+    "shear_positive": {
+      "tested": 144,
+      "sustained": 18,
+      "feedback_specific": 18
+    },
+    "shear_negative": {
+      "tested": 144,
+      "sustained": 18,
+      "feedback_specific": 18
+    },
+    "current_positive": {
+      "tested": 144,
+      "sustained": 4,
+      "feedback_specific": 4
+    },
+    "current_negative": {
+      "tested": 144,
+      "sustained": 4,
+      "feedback_specific": 4
+    },
+    "combined_heat_shear_current": {
+      "tested": 144,
+      "sustained": 13,
+      "feedback_specific": 13
+    }
+  }
+}
+
+finished_utc=2026-12-29T01:05:19.221517Z
+return_code=0
