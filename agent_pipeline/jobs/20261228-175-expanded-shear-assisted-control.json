@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "job_id": "20261228-175-expanded-shear-assisted-control",
+  "enabled": true,
+  "kind": "independent_expanded_shear_assisted_reduced_hypothesis_screen",
+  "related_blocked_job": "20261221-174-native-fourth-timestep-fixed-extraction",
+  "runner": "tools/tct_mechanism_explorer/run_expanded_shear_regime_175.sh",
+  "timeout_seconds": 900,
+  "result_paths": [
+    "validation_runs/tct_expanded_shear_regime_175"
+  ],
+  "summary_path": "validation_runs/tct_expanded_shear_regime_175/summary.json",
+  "fuel_track": "fuel_agnostic_control",
+  "purpose": "Explore temperature/shear/turbulence feedback and uncertain current-to-shear coupling with signed single and combined matched command-norm interventions, feedback ablation, post-pulse baselines, numerical refinement and retained native HDF5 schema inventory. Independent low-storage track; do not bypass 174 storage guard.",
+  "interpretation_contract": {
+    "planned_native_solver_runs": 0,
+    "reduced_parameter_cases": 1152,
+    "reduced_integrations": 2304,
+    "external_data_acquisition": false,
+    "physical_energy_match": false,
+    "threshold_calibrated": false,
+    "gate_promotion": false,
+    "width_gain_pct_gt": 0.02,
+    "Jpk_change_pct_le": 0.1,
+    "zero_equivalence_abs_le": 1e-12
+  }
+}
