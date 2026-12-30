@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "job_id": "20261228-175-expanded-shear-assisted-control",
+  "processed_result_job_id": "20261228-175-expanded-shear-assisted-control",
+  "classification": "TCT_EXPANDED_SHEAR_REDUCED_HYPOTHESIS_SCREEN_COMPLETE",
+  "fuel_track": "fuel_agnostic_control",
+  "machine": "Ubuntu reduced ODE; retained normalized-native-M3D-C1 schema inventory",
+  "shot_ids": [],
+  "machine_receipt_blob_sha": "bfa44bfca8ed77627bfe1ff910243b90ad2abb96",
+  "summary_blob_sha": "521bff213c6fabab077037050899a1bcea2b193a",
+  "return_code": 0,
+  "solver_runs": 0,
+  "elapsed_seconds": 4.322863340377808,
+  "scientific_interpretation": "Supports persistence only within assumed ODE; physical mechanism neutral. 1152 cases, 2304 integrations; direct shear 36/288, current 8/288, combined 13/144, heat 0/144; all 57 positives feedback-specific. Zero-command and null-coupling errors zero; timestep max difference 0.0005750950640033281, zero decision disagreements. Nine retained frames hash-verified; semantics and physical shear not established.",
+  "frozen_gates": {
+    "width_gain_pct_gt": 0.02,
+    "Jpk_change_pct_le": 0.1,
+    "zero_equivalence_abs_le": 1e-12,
+    "pairwise_relative_consistency_le": 0.25
+  },
+  "claim_boundary": "No physical calibration, H-mode, ELM suppression, temporal convergence, controller authority, p-B11 fidelity, ignition or net power. No external intake. Normalized command norm is not physical energy.",
+  "new_job_id": null,
+  "successor_status": "No later job in pinned inventory. Reconcile acknowledgement first; next prioritize 174 storage recovery verification and fourth timestep replacement; native field semantics audit before shear interpretation.",
+  "processed_utc": "2026-12-30T16:25:02Z"
+}
