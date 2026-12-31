@@ -1,0 +1,37 @@
+{
+  "branch": "agent/tct-pulse-train-audit",
+  "elapsed_seconds": 1974.9988415241241,
+  "error": null,
+  "finished_utc": "2026-12-31T18:00:22.189170Z",
+  "git_artifact_policy": {
+    "local_only_omitted_count": 0,
+    "local_only_omitted_files": [],
+    "max_file_bytes": 99614720,
+    "max_total_bytes": 268435456,
+    "selected_result_bytes": 0,
+    "selected_result_files": []
+  },
+  "head_before": "33004ce49174d891037a20f7762bf672c9b28520",
+  "host": "ubuntu",
+  "job_file": "agent_pipeline/jobs/20261231-176-native-fourth-timestep-fixed-extraction-retry.json",
+  "job_id": "20261231-176-native-fourth-timestep-fixed-extraction-retry",
+  "log_path": "agent_pipeline/logs/20261231-176-native-fourth-timestep-fixed-extraction-retry.log",
+  "log_sha256": "d867758c2aa22efd97c6220831a6ee24575c5530f69a4717a36a7ccf6263a288",
+  "platform": "Linux-7.0.0-14-generic-x86_64-with-glibc2.43",
+  "python": "3.14.4",
+  "result_paths": [
+    "validation_runs/m3dc1_tct_native_fourth_timestep_176"
+  ],
+  "return_code": 1,
+  "runner": "tools/tct_mechanism_explorer/run_native_fourth_timestep_fixed_extraction_176.sh",
+  "runner_sha256": "67785cdfa78a1cb1988a3cb0fac5136cb12505686951cf803915a5f5d15c881f",
+  "runtime_wrapper": "tools/agent_pipeline/run_tct_job.sh",
+  "runtime_wrapper_sha256": "494e9bf2fe9d3c693545d715f909a662a0c7718735aee544bed3f45bf5c336d8",
+  "schema_version": 1,
+  "started_utc": "2026-12-31T17:27:27.189436Z",
+  "success": false,
+  "summary": null,
+  "summary_path": "validation_runs/m3dc1_tct_native_fourth_timestep_176/summary.json",
+  "summary_sha256": null,
+  "timed_out": false
+}

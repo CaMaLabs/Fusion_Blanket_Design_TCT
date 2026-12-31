@@ -1,0 +1,34 @@
+job_id=20261231-176-native-fourth-timestep-fixed-extraction-retry
+started_utc=2026-12-31T17:27:27.189436Z
+head_before=33004ce49174d891037a20f7762bf672c9b28520
+TCT_RUNTIME repo=/home/ubuntu/work/openmc/sweep
+TCT_RUNTIME python=/home/ubuntu/work/openmc/sweep/.venv-dudson/bin/python
+TCT_RUNTIME python_version=3.14.4
+TCT_RUNTIME venv=/home/ubuntu/work/openmc/sweep/.venv-dudson
+TCT_RUNTIME tmpdir=/tmp/tct-ubuntu
+TCT_RUNTIME spack_env=m3dc1-deps
+[176] solve baseline
+[176] solve same_mode_zero
+[176] solve neg_double
+[176] fixed extraction 0.01 PASS
+[176] fixed extraction 0.02 PASS
+[176] fixed extraction 0.03 PASS
+Traceback (most recent call last):
+  File "<stdin>", line 196, in <module>
+  File "/usr/lib/python3.14/json/__init__.py", line 242, in dumps
+    **kw).encode(obj)
+          ~~~~~~^^^^^
+  File "/usr/lib/python3.14/json/encoder.py", line 202, in encode
+    chunks = self.iterencode(o, _one_shot=True)
+  File "/usr/lib/python3.14/json/encoder.py", line 263, in iterencode
+    return _iterencode(o, 0)
+  File "/usr/lib/python3.14/json/encoder.py", line 182, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+                    f'is not JSON serializable')
+TypeError: Object of type bool is not JSON serializable
+when serializing dict item 'Jpk_approx_intervals_disjoint'
+when serializing dict item '0.01'
+when serializing dict item 'effects'
+
+finished_utc=2026-12-31T18:00:22.189124Z
+return_code=1
